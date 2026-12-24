@@ -1,0 +1,5 @@
+# 보너스: 팀원 아이디로 바꾸고 파일 이름을 CODEOWNERS로 바꾸면 자동으로 리뷰어가 지정된다.
+# 없는 아이디가 있으면 그 줄은 동작하지 않는다.
+# *            @team-lead-id
+# /docs/       @member1-id
+# /src/        @member2-id
